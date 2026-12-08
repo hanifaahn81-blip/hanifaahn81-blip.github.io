@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+    color: #f8fafc;
+    background:
+        linear-gradient(rgba(10, 30, 35, 0.55), rgba(10, 30, 35, 0.55)),
+        url("Anime.jpeg") center / cover fixed no-repeat;
+}
+
+.page-card {
+    width: min(700px, 100%);
+    padding: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    background: rgba(20, 35, 38, 0.78);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(8px);
+}
+
+h1,
+h2 {
+    text-transform: capitalize;
+}
+
+h1 {
+    margin-top: 0;
+}
+p {
+    font-size: 18px;
+    color:#f8fafc;
+}
+.highlight {
+    padding: 30px;
+}
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 16px 0;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+}
+
+a {
+    color: #a7f3d0;
+    font-weight: bold;
+}
